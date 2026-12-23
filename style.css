@@ -1,0 +1,78 @@
+/* Colours taken from the Sadhu Vaswani International School logo */
+:root {
+  --green-dark: #19693c;
+  --green-darker: #124d2c;
+  --green-light: #90c63f;
+  --grey: #646466;
+  --pale: #f1f7e6;
+  --ink: #26332b;
+  --muted: #646466;
+  --paper: #f7faf1;
+  --white: #ffffff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink); background: var(--paper); line-height: 1.55;
+}
+header {
+  background: var(--white); text-align: center; padding: 22px 18px 20px;
+  border-bottom: 6px solid var(--green-light);
+}
+header .logo { display: block; margin: 0 auto 10px; height: 120px; width: auto; max-width: 70%; }
+header h1 { margin: 0; font-size: clamp(1.9rem, 5vw, 3rem); letter-spacing: 2px; color: var(--green-dark); }
+header p { margin: 6px 0 0; font-size: 1.05rem; color: var(--grey); font-weight: bold; letter-spacing: .5px; }
+nav { background: var(--green-dark); padding: 12px 18px; text-align: center; }
+nav a { color: white; text-decoration: none; font-weight: bold; margin: 0 12px; }
+nav a:hover { color: var(--green-light); text-decoration: underline; }
+.container { width: min(1120px, 92%); margin: 32px auto 55px; }
+.intro { text-align: center; margin: 0 auto 28px; max-width: 760px; }
+.intro h2, .page-title { color: var(--green-dark); }
+.grade-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px;
+}
+.grade-link {
+  display: block; padding: 26px 18px; text-align: center;
+  background: white; border: 1px solid #d9e6c3; border-top: 5px solid var(--green-light);
+  border-radius: 14px; color: var(--green-dark); text-decoration: none;
+  box-shadow: 0 4px 14px #19693c14; transition: transform .18s, box-shadow .18s;
+}
+.grade-link:hover { transform: translateY(-4px); box-shadow: 0 8px 22px #19693c2a; border-top-color: var(--green-dark); }
+.grade-link strong { display: block; font-size: 1.45rem; }
+.grade-link span { color: var(--muted); font-size: .92rem; }
+.project-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 22px; align-items: start;
+}
+.project-card {
+  background: white; border: 1px solid #d9e6c3; border-top: 5px solid var(--green-light);
+  border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px #19693c12;
+}
+.project-media { padding: 14px 14px 0; overflow: hidden; }
+.project-image {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain;
+  border-radius: 12px; background: var(--pale); color: var(--grey);
+}
+.image-credit { margin: 7px 2px 0; font-size: 11px; line-height: 1.45; color: var(--grey); overflow-wrap: anywhere; }
+.image-credit a { color: var(--green-dark); text-decoration: underline; }
+.project-content { padding: 18px; }
+.project-content h3 { color: var(--green-dark); margin: 0 0 12px; font-size: 1.15rem; }
+.project-content h4 { margin: 12px 0 6px; color: var(--grey); text-transform: uppercase; letter-spacing: .6px; font-size: .85rem; }
+.project-content ol { padding-left: 22px; margin: 6px 0 0; }
+.project-content li { margin-bottom: 7px; }
+.project-content li::marker { color: var(--green-dark); font-weight: bold; }
+.no-facts { color: var(--muted); font-style: italic; }
+.back-link {
+  display: inline-block; margin: 0 0 22px; padding: 10px 16px; border-radius: 8px;
+  background: var(--green-dark); color: white; text-decoration: none; font-weight: bold;
+}
+.back-link:hover { background: var(--green-light); color: var(--green-darker); }
+footer { text-align: center; padding: 20px; background: var(--grey); color: white; border-top: 6px solid var(--green-light); }
+footer a { color: white; }
+footer a:hover { color: var(--green-light); }
+@media (max-width: 520px) {
+  header { padding: 16px 14px; }
+  header .logo { height: 90px; }
+  nav a { display: inline-block; margin: 5px 8px; }
+}
+.credits{max-width:800px;margin:0 auto;padding-left:20px}.credits li{margin-bottom:12px;font-size:.92rem}.credits a{color:var(--green-dark)}

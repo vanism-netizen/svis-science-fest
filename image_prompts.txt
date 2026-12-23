@@ -1,0 +1,1425 @@
+SAVE AS: images/grade1/healthy-plate-build-a-healthy-plate.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Healthy plate (Build a healthy plate)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Half of a healthy plate should be fruits and vegetables.
+- Carrots help keep your eyes healthy because they have vitamin A.
+- Milk, curd and paneer have calcium, which makes your bones and teeth strong.
+- More than half of your body is water, so drinking water every day is important.
+- Dal, eggs and beans have protein, which helps your muscles grow.
+- Rice, roti and bread give you energy to run and play.
+- Bananas give quick energy, so many sportspeople eat them.
+- A cucumber is about 95% water.
+
+----------------------------------------
+SAVE AS: images/grade1/sink-or-float.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Sink or float". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Things that float stay on top of the water.
+- An apple floats because it has air inside it.
+- The coin is very small, but it sinks!
+- A plastic ball floats because it is full of air.
+- Ice floats on water. Look at the ice in your glass!
+- Most wood floats, like a pencil or a wooden spoon.
+- A ball of clay sinks, but clay shaped like a boat floats.
+- An egg sinks in plain water, but it floats in very salty water.
+
+----------------------------------------
+SAVE AS: images/grade1/natural-colour-changing-experiments.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Natural colour-changing experiments". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Gems have a sweet, colourful coat made of sugar.
+- When we pour water, the sugar coat starts to disappear into the water.
+- The colours run out of the Gems and move to the middle of the plate.
+- Look! The colours make a beautiful rainbow pattern.
+- The colours meet in the middle, but they do not mix at first.
+- Warm water makes the colours move faster.
+- After a while, the Gems look pale because their colour has gone into the water.
+- The chocolate inside the Gem does not disappear in water.
+
+----------------------------------------
+SAVE AS: images/grade1/my-five-sense-organs.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "My five sense organs". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- We have five senses: sight, hearing, smell, taste and touch.
+- Your tongue has thousands of tiny taste buds.
+- Food tastes less strong when you hold your nose, because smell helps you taste.
+- Your fingertips are some of the most sensitive parts of your body.
+- You blink about 15 to 20 times every minute.
+- Your ears help you hear and also help you keep your balance.
+- Your eyes can see millions of different colours.
+- A dog can smell far better than a person.
+
+----------------------------------------
+SAVE AS: images/grade1/day-and-night-with-a-torch-and-globe.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Day and night with a torch and globe". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The Earth is round like a ball, just like the globe.
+- The Earth keeps spinning round and round, like a top.
+- The side of the Earth that faces the Sun has day.
+- The side of the Earth away from the Sun has night.
+- When it is day in India, it is night in America.
+- The Sun does not really move. The Earth spins, so the Sun looks like it moves.
+- The Sun is a star. It is the closest star to us.
+- The Moon does not make its own light. The Sun lights it up.
+
+----------------------------------------
+SAVE AS: images/grade1/magnet-fishing.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Magnet fishing". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A magnet can pull some things towards it without even touching them.
+- Magnets pull things made of iron, like paper clips and pins.
+- Magnets do not pull plastic, wood or paper.
+- A fish with a paper clip on it can be caught by a magnet!
+- A magnet can pull even through water. That is why we can go fishing!
+- Every magnet has two ends. One is called north and one is called south.
+- Two magnets can pull together or push each other away.
+- Fridge magnets stick because the fridge door is made of steel.
+
+----------------------------------------
+SAVE AS: images/grade1/science-wheel-air-water-plants-animals.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Science wheel: air, water, plants, animals". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Plants make their own food using sunlight, air and water.
+- Plants give out oxygen, the air we need to breathe.
+- Air is all around us, but we cannot see it. Wind is moving air.
+- Water covers about 71% of Earth.
+- Most of Earth's water is salty sea water; only a little is fresh water we can drink.
+- Some bamboo plants can grow almost 1 metre in one day.
+- The blue whale is the biggest animal that has ever lived.
+- The cheetah is the fastest animal on land.
+
+----------------------------------------
+SAVE AS: images/grade1/balloon-magic.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Balloon magic". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Many balloons are made from rubber that comes from rubber trees.
+- When we blow into a balloon, air fills it up and makes it big.
+- Air is all around us. We cannot see it, but it takes up space.
+- Let go of a blown-up balloon and it zooms away as the air rushes out!
+- A balloon rocket moves forward because air pushes out of the back.
+- Rub a balloon on your hair and it can stick to the wall!
+- Helium balloons float up because helium is lighter than air.
+- A balloon gets smaller in the cold and bigger in the warm.
+
+----------------------------------------
+SAVE AS: images/grade1/the-60-second-bridge-challenge.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The 60-second bridge challenge". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A bridge helps us cross over water or a road.
+- A flat paper bridge bends very easily.
+- Fold the paper like a fan and it becomes much stronger!
+- Triangle shapes make bridges strong.
+- Arch shapes, like a rainbow, are also very strong.
+- Bridges can be made of stone, wood or steel.
+- The Howrah Bridge in Kolkata is very big, and lots of people cross it every day.
+- Ants can hold on to each other to make a bridge with their bodies!
+
+----------------------------------------
+SAVE AS: images/grade1/parts-of-a-plant.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Parts of a plant". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A plant has roots, a stem, leaves, flowers and fruits.
+- Roots drink water from the soil.
+- Roots also hold the plant tight in the ground.
+- The stem carries water up, like a straw.
+- Leaves make food for the plant using sunlight.
+- Flowers make seeds, and seeds grow into new plants.
+- Bees help flowers by carrying pollen.
+- Carrots and radishes are roots that we eat.
+
+----------------------------------------
+SAVE AS: images/grade1/shadow-magic.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Shadow magic". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A shadow forms when something blocks the light.
+- We need light to make a shadow.
+- Your shadow is always on the side away from the light.
+- Move your hand closer to the torch and the shadow gets bigger!
+- Move your hand away and the shadow gets smaller.
+- You can make animal shapes with hand shadows.
+- Your shadow is long in the morning and evening, and short at noon.
+- On a cloudy day, shadows are hard to see.
+
+----------------------------------------
+SAVE AS: images/grade1/the-mystery-touch-challenge.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The mystery touch challenge". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- We feel things with our skin.
+- Our fingertips can feel even tiny bumps.
+- Things can feel soft, hard, rough, smooth, hot or cold.
+- A feather feels soft, and a stone feels hard.
+- Sandpaper feels rough, and glass feels smooth.
+- Some people read with their fingers by feeling raised dots called Braille.
+- Everyone has different fingerprints, even twins!
+- Our fingers get wrinkly when we stay in water for a long time.
+
+----------------------------------------
+SAVE AS: images/grade2/lotus-leaf-why-it-stays-dry.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Lotus leaf: why it stays dry". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Lotus plants usually grow in ponds and lakes.
+- Lotus leaves have a special waxy coating.
+- Water forms tiny round drops on the leaf.
+- Water rolls off the leaf instead of spreading.
+- The leaf surface is covered with tiny bumps.
+- Dust and dirt can roll away with water droplets.
+- This special water-repelling property is called the Lotus Effect.
+- Scientists study lotus leaves to make self-cleaning materials.
+
+----------------------------------------
+SAVE AS: images/grade2/means-of-transport.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Means of transport". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The wheel is one of the most important inventions in transport history.
+- Bicycles have two wheels.
+- Trains run on railway tracks.
+- Boats and ships travel on water.
+- Aeroplanes can fly high above the clouds.
+- Helicopters can take off and land vertically.
+- Electric vehicles use electricity instead of petrol or diesel.
+- Walking and cycling help us stay healthy and reduce pollution.
+
+----------------------------------------
+SAVE AS: images/grade2/magnetic-marvels-the-sorting-challenge.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Magnetic Marvels: The Sorting Challenge". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Magnets have two poles: North and South.
+- Opposite poles attract each other.
+- Like poles repel each other.
+- Magnets attract objects made of iron and some types of steel.
+- Magnets do not attract all metals.
+- A magnet can attract an iron object without touching it.
+- The Earth acts like a giant magnet.
+- Magnets are used in refrigerator doors, speakers and compasses.
+
+----------------------------------------
+SAVE AS: images/grade2/the-wonderful-world-of-plants.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The wonderful world of plants". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Plants are living things.
+- Trees are tall plants with strong, woody stems.
+- Climbers need support to grow upwards.
+- Creepers spread along the ground.
+- Cactus plants can grow in dry deserts.
+- Some plants, like the Venus flytrap, catch insects.
+- Plants make their food using sunlight, water and air.
+- Plants give us food, oxygen, shade and medicines.
+
+----------------------------------------
+SAVE AS: images/grade2/the-wonderful-world-of-seasons.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The wonderful world of seasons". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The Earth takes about one year to go around the Sun.
+- Seasons bring changes in weather.
+- Summer is usually hot and sunny in many parts of India.
+- We use umbrellas and raincoats during the rainy season.
+- We wear woollen clothes during cold weather.
+- Some trees shed their leaves during certain seasons.
+- Many flowers bloom in spring.
+- Different seasons bring different fruits, vegetables and activities.
+
+----------------------------------------
+SAVE AS: images/grade2/click-send-receive.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Click, Send, Receive!". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Communication helps us share thoughts and information.
+- Long ago, people used pigeons to carry messages.
+- Letters travel from one place to another through the postal system.
+- A telephone helps us talk to people far away.
+- Radio sends information through sound.
+- Television shares both pictures and sounds.
+- Emails can reach people in just a few seconds.
+- The internet helps people communicate across the world.
+
+----------------------------------------
+SAVE AS: images/grade2/sprouting-seeds.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Sprouting seeds". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A seed is the beginning of a new plant.
+- Seeds need water, air and suitable warmth to germinate.
+- The first part to come out is usually the tiny root.
+- The root grows downwards into the soil.
+- The shoot grows upwards towards the light.
+- Beans, peas and chickpeas can be used for sprouting.
+- Some seeds are very tiny, while others are very large.
+- A seed can grow into a plant that produces many more seeds.
+
+----------------------------------------
+SAVE AS: images/grade2/the-floating-lemon-mystery.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The floating lemon mystery". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Some objects float on water, while others sink.
+- A whole lemon usually floats in water.
+- A peeled lemon usually sinks.
+- The peel contains tiny air spaces.
+- These air spaces help the whole lemon float.
+- Removing the peel makes the lemon denser overall.
+- An object floats when its average density is lower than that of water.
+- This experiment shows that even a lemon peel can make a big difference!
+
+----------------------------------------
+SAVE AS: images/grade2/the-journey-of-time-from-sundials-to-smartwatches.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The Journey of Time – From Sundials to Smartwatches". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- People have used different ways to measure time for thousands of years.
+- A sundial uses the Sun's shadow to show time.
+- Sundials cannot work properly at night.
+- Water clocks measured time using flowing water.
+- Sand clocks measure time using falling sand.
+- Mechanical clocks use moving parts to keep time.
+- Digital clocks show time using numbers.
+- Smartwatches can show time, count steps and track activities.
+
+----------------------------------------
+SAVE AS: images/grade2/balanced-diet.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Balanced diet". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Food gives us energy to play, learn and work.
+- Rice, bread and potatoes provide energy.
+- Pulses, eggs and milk help our bodies grow.
+- Fruits and vegetables provide important vitamins and minerals.
+- Water helps our body work properly.
+- Eating different kinds of food helps us stay healthy.
+- Too much sugary food is not good for our teeth and health.
+- A balanced diet includes different food groups in the right amounts.
+
+----------------------------------------
+SAVE AS: images/grade2/clothing-through-time.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Clothing through time". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Long ago, people used leaves, animal skins and tree bark to cover their bodies.
+- Cotton comes from cotton plants.
+- Wool comes from the fleece of sheep and other wool-producing animals.
+- Silk is made by silkworms.
+- Nylon and polyester are examples of artificial fibres.
+- Cotton clothes are comfortable in hot weather.
+- Woollen clothes help keep us warm in winter.
+- Modern machines help make clothes in different colours, patterns and designs.
+
+----------------------------------------
+SAVE AS: images/grade2/air-the-invisible-wonder-its-properties-and-uses.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "AIR – The Invisible Wonder: Its properties and uses". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Air is all around us, even though we cannot see it.
+- Air occupies space.
+- Air has weight.
+- Moving air is called wind.
+- We need oxygen from the air to breathe.
+- Plants use carbon dioxide from the air to make food.
+- Air helps clothes dry faster.
+- Wind can turn windmills and generate electricity.
+
+----------------------------------------
+SAVE AS: images/grade2/nature-s-magic-how-burdock-seeds-inspired-velcro.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Nature's Magic: How burdock seeds inspired Velcro". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Burdock is a plant that produces seeds covered with tiny hooks.
+- These tiny hooks help the seeds stick to animal fur and clothes.
+- The seeds use this method to travel to new places.
+- An inventor named George de Mestral noticed burdock seeds sticking to his clothes and his dog's fur.
+- He studied the tiny hooks on the seeds.
+- His observation inspired the invention of Velcro.
+- One side of Velcro has tiny hooks, while the other has tiny loops.
+- Copying ideas from nature to create useful inventions is called biomimicry.
+
+----------------------------------------
+SAVE AS: images/grade2/journey-of-water-from-rain-to-tap.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Journey of water: from rain to tap". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The Sun's heat causes water to evaporate.
+- Water vapour rises into the air.
+- Water vapour cools and forms tiny droplets in clouds.
+- Rain falls from clouds during precipitation.
+- Some rainwater flows into rivers and lakes.
+- Some rainwater seeps into the ground and becomes groundwater.
+- Water is treated to remove dirt and harmful germs before it is supplied for drinking.
+- Water reaches our homes through a network of pipes.
+
+----------------------------------------
+SAVE AS: images/grade2/mini-water-filter.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Mini water filter". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Water may contain dirt and other unwanted materials.
+- Gravel can trap larger pieces of dirt.
+- Sand helps remove smaller suspended particles.
+- Cotton or filter paper can trap some fine particles.
+- Charcoal can help reduce some impurities and odours.
+- Water passes through different layers during filtration.
+- Filtered water may still contain harmful germs.
+- Water must be properly treated and made safe before drinking.
+
+----------------------------------------
+SAVE AS: images/grade2/rainwater-harvesting.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Rainwater harvesting". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Rainwater harvesting means collecting and storing rainwater.
+- Rooftops can be used to collect rainwater.
+- Pipes carry rainwater from rooftops to storage tanks.
+- Filters help remove leaves and dirt.
+- Rainwater can be stored in tanks for later use.
+- Some rainwater can be directed into the ground to recharge groundwater.
+- Rainwater harvesting helps save water.
+- It is a useful way to prepare for water shortages.
+
+----------------------------------------
+SAVE AS: images/grade2/save-our-soil.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Save our soil". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Soil is the top layer of the Earth's surface where many plants grow.
+- Soil contains tiny rock particles, air, water and organic matter.
+- Earthworms help make soil healthy.
+- Plant roots hold soil together.
+- Trees and grass help prevent soil erosion.
+- Soil erosion happens when wind or water carries away the topsoil.
+- Farmers need healthy soil to grow crops.
+- Planting trees and avoiding unnecessary cutting of trees help protect soil.
+
+----------------------------------------
+SAVE AS: images/grade2/phases-of-moon.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Phases of Moon". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The Moon is Earth's natural satellite.
+- The Moon does not produce its own light.
+- It shines because it reflects light from the Sun.
+- The Moon moves around the Earth.
+- The Moon appears to change shape during the month.
+- These changing appearances are called phases of the Moon.
+- There are eight commonly recognised main phases of the Moon.
+- A full Moon looks like a bright, round disc in the night sky.
+
+----------------------------------------
+SAVE AS: images/grade3/beak-activity.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Beak activity". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The sword-billed hummingbird has a beak longer than its body (excluding its tail)!
+- A crossbill has crossed beak tips that help it pull seeds out of pine cones.
+- A pelican's stretchy throat pouch can hold several litres of water.
+- A woodpecker can peck a tree thousands of times in a day!
+- Some parrots use their strong beaks like an extra hand to climb trees.
+- Flamingos have specially shaped beaks that help them filter tiny food particles from water.
+- The toucan's enormous-looking beak is surprisingly lightweight because it has a honeycomb-like internal structure.
+- Birds of prey have hooked beaks that help them tear their food.
+
+----------------------------------------
+SAVE AS: images/grade3/miniature-water-cycle.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Miniature water cycle". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Some of the water on Earth is billions of years old!
+- A large cloud can weigh hundreds of thousands of kilograms, even though it appears to float effortlessly!
+- Antarctica holds around 70% of Earth's freshwater, mostly locked up in ice.
+- Some raindrops begin their journey as ice crystals high inside clouds.
+- The water you drink today may once have passed through the environment of dinosaurs!
+- Water can travel from an ocean to the atmosphere, fall as rain and eventually return to the ocean.
+- The Sun provides the energy that drives evaporation and powers the water cycle.
+- Scientists have discovered water vapour on other planets and moons, but Earth's water cycle is particularly special because it supports life.
+
+----------------------------------------
+SAVE AS: images/grade3/stomata-experiment.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Stomata experiment". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A corn plant can have millions of stomata across its leaves!
+- Cacti open their stomata mainly at night to reduce water loss in the desert.
+- Some aquatic plants have stomata only on the upper surface of their floating leaves!
+- Plants release water vapour through tiny openings in their leaves. This process is called transpiration.
+- A large tree can release hundreds of litres of water into the atmosphere in a day under suitable conditions.
+- Each stoma is surrounded by two special cells called guard cells that control its opening and closing.
+- Some plants can adjust the opening of their stomata when water becomes scarce.
+- Plants have no lungs, yet they exchange gases through millions of tiny openings!
+
+----------------------------------------
+SAVE AS: images/grade3/mini-composting-system.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Mini composting system". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Earthworms have five pairs of hearts!
+- A handful of healthy soil can contain billions of microorganisms.
+- Compost heaps can become surprisingly warm because microorganisms release heat while breaking down waste.
+- Some fungi glow in the dark! This phenomenon is called bioluminescence.
+- Earthworms help loosen the soil and improve its structure.
+- Some fungi can break down tough materials such as dead wood.
+- Composting turns vegetable peels, dry leaves and other organic waste into nutrient-rich material.
+- Some decomposers are so tiny that millions can live in a very small amount of soil!
+
+----------------------------------------
+SAVE AS: images/grade3/optical-illusion.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Optical illusion". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Your brain fills in missing information in pictures without you even noticing!
+- The same colour can look completely different depending on the colours surrounding it.
+- Some still pictures appear to move because of the way our brain processes patterns.
+- You have a blind spot in each eye, but your brain fills in the missing information!
+- The Moon can appear much larger near the horizon than when it is high in the sky. This is called the Moon illusion.
+- Two lines of exactly the same length can appear different because of the shapes around them.
+- A spinning optical illusion called the spinning dancer can appear to rotate in either direction.
+- Your brain combines information from both eyes to help you understand depth and distance.
+
+----------------------------------------
+SAVE AS: images/grade3/transport-in-plants-how-water-travels-up.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Transport in plants: how water travels up". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The tallest living trees in the world are taller than 110 metres!
+- Water can travel more than 100 metres upwards inside some giant trees.
+- Plants have special tubes called xylem that carry water from the roots to the leaves.
+- Plants have no heart to pump water, yet water reaches their highest leaves!
+- Transpiration from leaves helps pull water upwards through a plant.
+- Water molecules stick to one another. This property is called cohesion and helps maintain a continuous water column.
+- Coloured water can make the hidden water-transport pathways inside celery stalks visible.
+- The giant sequoia is so enormous that some of its trunks are wide enough for people to walk through hollowed sections.
+
+----------------------------------------
+SAVE AS: images/grade3/paper-reborn-handmade-paper.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Paper reborn: handmade paper". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Paper was invented in ancient China around 2,000 years ago.
+- Some special handmade papers contain seeds and can be planted after use!
+- Some handmade paper is produced using elephant dung because it contains undigested plant fibres.
+- Paper is made from tiny plant fibres that form an interlocking network.
+- Paper fibres become shorter every time paper is recycled, so paper cannot be recycled endlessly.
+- Before paper became common, people wrote on clay tablets, papyrus and animal skins.
+- Paper can be made from materials such as cotton rags, bamboo and agricultural waste.
+- Some of the world's smallest printed books are so tiny that they require magnification to read!
+
+----------------------------------------
+SAVE AS: images/grade3/biomimicry-honeycomb-wrapping-for-fragile-items.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Biomimicry – honeycomb wrapping for fragile items". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Hexagons are space-saving shapes! Honeybees use hexagons because they fit together without leaving gaps.
+- A honeycomb is made from beeswax produced by special glands on the bodies of worker bees.
+- Bees use surprisingly little wax to construct their honeycombs, making them highly efficient structures.
+- A honeycomb's hexagonal structure is strong and lightweight at the same time.
+- Engineers take inspiration from honeycombs when designing lightweight aircraft panels and protective packaging.
+- Hexagonal structures help distribute forces across neighbouring cells.
+- Honeycomb structures are used in some bicycle helmets, doors, furniture and vehicle components.
+- Nature designed a brilliant packaging system millions of years before humans invented bubble wrap!
+
+----------------------------------------
+SAVE AS: images/grade3/nature-s-lab-natural-dyes.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Nature's lab: natural dyes". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Butterfly pea flowers can change from blue to purple and pink when the acidity of the liquid changes.
+- Turmeric can act as a natural indicator and turn reddish-brown in alkaline solutions.
+- Beetroot gets its red-purple colour from pigments called betalains.
+- Indigo was once so valuable that it was called blue gold!
+- Some natural dyes have been used to colour fabrics for thousands of years.
+- The red colour of tomatoes comes from a pigment called lycopene.
+- Red cabbage juice can change colour when mixed with acidic or alkaline substances.
+- Some natural dyes fade in sunlight, while others are more resistant to light.
+
+----------------------------------------
+SAVE AS: images/grade3/mystery-of-coloured-shadows.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Mystery of coloured shadows". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A shadow does not always have to be black. It can be colourful!
+- Red, green and blue light can combine to produce white light.
+- Your television uses tiny red, green and blue light sources to create millions of colours.
+- Coloured shadows are created when different light sources are blocked in different ways.
+- When red and green lights overlap, they produce yellow light.
+- When red and blue lights overlap, they produce magenta light.
+- When green and blue lights overlap, they produce cyan light.
+- The colour of a shadow depends on which light sources are blocked and which still reach the surface.
+
+----------------------------------------
+SAVE AS: images/grade3/sun-tracker-using-sunflower-biomimicry.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Sun-tracker using sunflower biomimicry". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Sunlight takes approximately 8 minutes and 20 seconds to travel from the Sun to Earth.
+- The energy reaching Earth from the Sun in one hour is greater than the energy humans use worldwide in an entire year.
+- The International Space Station uses enormous solar panels to generate electricity.
+- Solar panels were used in some of the earliest artificial satellites.
+- Solar-powered aircraft have flown using energy collected from sunlight.
+- Solar panels can generate electricity even on cloudy days, although usually less than in direct sunlight.
+- The Sun is approximately 150 million kilometres away from Earth.
+- Solar cells can convert sunlight directly into electrical energy without moving parts.
+
+----------------------------------------
+SAVE AS: images/grade3/no-electricity-speaker-cup.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "No electricity speaker cup". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The pistol shrimp produces a powerful snapping sound by rapidly closing its claw, creating a bubble that briefly becomes extremely hot.
+- Elephants communicate using very low-frequency sounds that humans cannot hear.
+- Sound travels roughly four times faster in water than in air.
+- Blue whale calls can travel hundreds of kilometres underwater under suitable conditions.
+- Astronauts cannot hear sounds directly through empty space because sound needs a medium to travel.
+- Some insects use their wings or body parts to produce sounds.
+- Bats use echoes to navigate and locate objects in the dark. This is called echolocation.
+- Dolphins can use sound waves and echoes to find food and navigate underwater.
+
+----------------------------------------
+SAVE AS: images/grade3/earthquake-proof-shake-table-tower-challenge.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Earthquake-proof 'Shake Table' Tower Challenge". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Taipei 101 in Taiwan has a giant steel ball weighing about 660 tonnes inside it to help reduce building movement!
+- Some skyscrapers are designed to sway slightly instead of remaining completely rigid.
+- Special rubber-and-steel bearings can be placed beneath buildings to reduce earthquake shaking.
+- Engineers use shaking platforms to test how buildings respond to earthquake-like movements.
+- Japan uses advanced earthquake-resistant technologies in many buildings.
+- Some bridges have special flexible connections to help them withstand ground movement.
+- A building's shape and foundation can affect how it responds during an earthquake.
+- Some modern buildings use sensors that can detect movement and help engineers monitor structural safety.
+
+----------------------------------------
+SAVE AS: images/grade3/obstacle-path-cars-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Obstacle path cars (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade3/math.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Math". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade4/walking-rainbow-water.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Walking rainbow water". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Water can travel upwards through tiny spaces in paper towels!
+- This movement of water is called capillary action.
+- Plants use capillary action to move water from their roots towards their leaves.
+- Paper towels have tiny spaces between their fibres that help water travel.
+- You can create a rainbow without using a paintbrush!
+- Red, yellow and blue are primary colours that can be mixed to make other colours.
+- Water travels from one cup to another through the paper towel bridge.
+- The rainbow appears because colours mix as water moves between the cups.
+
+----------------------------------------
+SAVE AS: images/grade4/run-away-pepper-surface-tension.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Run away pepper – surface tension". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Pepper can float on the surface of water!
+- Water molecules attract one another and stick together.
+- This attraction creates something called surface tension.
+- A tiny drop of soap can make pepper suddenly move away!
+- Soap reduces the surface tension of water.
+- Water behaves as if it has a very thin, stretchy skin.
+- Some insects, like water striders, can walk on water because of surface tension.
+- A little soap can create a big scientific surprise!
+
+----------------------------------------
+SAVE AS: images/grade4/the-potato-that-drinks-water-osmosis.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The potato that drinks water – osmosis". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Potatoes contain a lot of water!
+- Water can move in and out of potato cells.
+- This movement of water through a selectively permeable membrane is called osmosis.
+- Potato pieces can become firm when they absorb water.
+- Potato pieces may become soft when they lose water.
+- Salt water can draw water out of potato cells.
+- Osmosis also helps plant roots absorb water from the soil.
+- Even a potato can teach us how living cells manage water!
+
+----------------------------------------
+SAVE AS: images/grade4/water-that-does-not-fall-atmospheric-pressure.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Water that does not fall – atmospheric pressure". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Air is invisible, but it is all around us!
+- The air around Earth has weight.
+- The force exerted by air is called atmospheric pressure.
+- Air pressure pushes in all directions.
+- A simple card can hold water inside an upside-down glass!
+- Air pressure pushes the card upwards and helps keep it in place.
+- We live at the bottom of a huge ocean of air called the atmosphere.
+- Atmospheric pressure also helps us drink through a straw!
+
+----------------------------------------
+SAVE AS: images/grade4/woodpecker-the-shock-absorber-challenge.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Woodpecker – the shock absorber challenge". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A woodpecker can peck a tree up to 20 times per second!
+- Its strong beak works like a tiny hammer.
+- Woodpeckers have special skull structures that help protect their brains.
+- Their long tongues help them catch insects hiding deep inside tree holes.
+- Some woodpeckers have sticky tongues that help them catch ants and beetle larvae.
+- Their stiff tail feathers act like a support stand while climbing trees.
+- Woodpeckers make holes in trees to build their nests.
+- Their pecking can sound like someone using a tiny electric drill!
+
+----------------------------------------
+SAVE AS: images/grade4/rainbow-density-tower.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Rainbow density tower". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade4/light-and-shadows-refraction-of-light.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Light and shadows – refraction of light". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade4/pine-cones-nature-s-weather-detector.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Pine cones – nature's weather detector". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Pine cones can open and close depending on the moisture in the air.
+- Dry weather makes many pine cones open up.
+- Rainy and humid weather makes them close.
+- Pine cones protect tiny seeds inside their scales.
+- Pine cones are nature's little weather watchers!
+- Some pine tree seeds have wings that help them fly away in the wind.
+- Squirrels love eating pine cone seeds.
+- A pine cone can take several months or even years to mature, depending on the species.
+
+----------------------------------------
+SAVE AS: images/grade4/colour-changing-cabbage-magic-acidic-or-alkaline.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Colour changing cabbage magic – acidic or alkaline". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Red cabbage juice can act like a natural colour-changing magic potion!
+- Red cabbage contains a special pigment called anthocyanin.
+- Lemon juice can turn red cabbage juice pink or reddish.
+- Baking soda can make red cabbage juice turn blue or greenish.
+- Scientists use substances called indicators to test whether something is acidic or alkaline.
+- Vinegar and lemon juice are examples of acidic substances.
+- Soap solution and baking soda solution are examples of alkaline substances.
+- Red cabbage can help us explore chemistry without using artificial colour indicators!
+
+----------------------------------------
+SAVE AS: images/grade4/cactus-the-water-conservation-challenge.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Cactus – The Water Conservation Challenge". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A cactus can survive in places where rain is very rare.
+- Its thick green stem stores water for dry days.
+- Cactus spines are actually modified leaves!
+- Spines help reduce water loss and protect the plant from hungry animals.
+- A cactus has a waxy outer layer that helps prevent water from escaping.
+- Many cacti have roots that spread out widely to collect rainwater quickly.
+- Some cacti bloom with beautiful and colourful flowers.
+- The giant saguaro cactus can grow taller than a two-storey building!
+
+----------------------------------------
+SAVE AS: images/grade4/grandma-s-traditional-skincare-remedies.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Grandma's Traditional Skincare Remedies". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Aloe vera leaves contain a clear gel traditionally used to soothe the skin.
+- Turmeric has been used in traditional skincare for generations.
+- Cucumber contains a lot of water and feels cool on the skin.
+- Rose water has been traditionally used as a refreshing skin mist.
+- Honey attracts and holds moisture, which is why it is used in some skincare products.
+- Coconut oil is traditionally used to moisturise dry skin.
+- Oatmeal is used in some skincare products to soothe dry, itchy skin.
+- Nature provides many ingredients that are used in modern skincare products too!
+
+----------------------------------------
+SAVE AS: images/grade4/refill-station-sustainability.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Refill station- sustainability". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- One reusable water bottle can replace hundreds of single-use plastic bottles over time.
+- Refilling a bottle helps reduce plastic waste.
+- Plastic can take hundreds of years to break down in the environment.
+- Reusable bottles help keep our surroundings cleaner.
+- Producing new plastic bottles uses energy and natural resources.
+- Carrying your own bottle is a small step towards a greener planet.
+- Water refill stations encourage everyone to drink water without buying new bottles.
+- The three Rs of sustainability are Reduce, Reuse and Recycle!
+
+----------------------------------------
+SAVE AS: images/grade4/interactive-science-explorer-a-presentation-on-water-cycle-plants-and-habitats-computer.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Interactive Science Explorer - A presentation on Water Cycle, Plants and Habitats- Computer". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The water you drink today could have once been drunk by a dinosaur millions of years ago!
+- The Sun is the main source of energy that drives the water cycle.
+- Some water droplets in clouds can remain suspended for days before falling as rain.
+- Water can change from liquid to gas without boiling. This process is called evaporation.
+- Plants can communicate with each other using chemical signals.
+- Bamboo is one of the fastest-growing plants in the world. Some species can grow almost a metre in a single day!
+- A sunflower's young flower head follows the Sun across the sky. This movement is called heliotropism.
+- Plants produce oxygen during photosynthesis, helping us breathe!
+
+----------------------------------------
+SAVE AS: images/grade5/the-food-chemistry-lab-find-the-hidden-starch.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The Food Chemistry Lab – Find the hidden starch!". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Plants make their own food using sunlight through photosynthesis.
+- Potatoes, rice and bread contain starch, which provides energy to our body.
+- Iodine solution turns blue-black when it comes into contact with starch.
+- Digestion of starch begins inside your mouth, even before you swallow.
+- If you chew plain bread for long enough, it may start tasting slightly sweet.
+- Cornstarch mixed with water creates a substance called Oobleck that behaves differently when force is applied.
+- Green bananas contain more starch than ripe bananas.
+- Starch is used to make some biodegradable packaging materials.
+
+----------------------------------------
+SAVE AS: images/grade5/seed-o-metic.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Seed-o-metic". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A tiny seed can grow into a giant tree.
+- Some seeds can remain dormant for hundreds of years under suitable conditions.
+- Seeds generally need water, oxygen and a suitable temperature to germinate.
+- Roots can sense gravity and usually grow downwards.
+- Young shoots generally grow towards light.
+- A coconut is a fruit containing a seed that can travel across oceans.
+- Dandelion seeds have natural parachutes that help them fly.
+- Some plants burst open their seed pods to scatter seeds.
+
+----------------------------------------
+SAVE AS: images/grade5/pumping-heart-model.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Pumping heart model". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Your heart beats approximately 100,000 times a day.
+- Your heart is roughly the size of your fist.
+- An adult heart pumps approximately 7,000 litres of blood every day.
+- An octopus has three hearts.
+- The blue whale has the largest heart of any living animal.
+- Your heart has its own natural electrical signalling system.
+- Your heartbeat usually becomes faster when you exercise.
+- Heart valves work like one-way doors to control blood flow.
+
+----------------------------------------
+SAVE AS: images/grade5/balloon-rocket-launch.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Balloon rocket launch". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A balloon rocket works on Newton's third law of motion.
+- Rockets can travel through the vacuum of space.
+- Rockets carry their own propellant and do not need surrounding air to push against.
+- The International Space Station travels at approximately 28,000 kilometres per hour.
+- Astronauts aboard the space station experience around 16 sunrises every day.
+- Some rockets can land vertically and be reused.
+- Spacecraft can use electricity to accelerate particles for propulsion.
+- Squids move using a form of jet propulsion.
+
+----------------------------------------
+SAVE AS: images/grade5/rainwater-harvesting.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Rainwater harvesting". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Approximately 71% of Earth's surface is covered with water.
+- Only about 2.5% of Earth's water is freshwater.
+- Most freshwater is stored in glaciers, ice caps and underground.
+- One millimetre of rainfall on one square metre of roof produces one litre of water before collection losses.
+- Rainwater harvesting was practised by ancient civilizations.
+- Rainwater harvesting can help recharge groundwater.
+- Scientists have found evidence of ancient rivers and lakes on Mars.
+- Special fog-catching nets can collect water from the air.
+
+----------------------------------------
+SAVE AS: images/grade5/spinning-straw.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Spinning straw". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Rubbing certain materials together can transfer electrons and create static electricity.
+- Static electricity can attract lightweight objects without touching them.
+- Lightning is a giant electrical discharge.
+- A rubbed balloon can sometimes stick to a wall.
+- Static electricity can make your hair stand up.
+- You may experience a tiny static shock after walking on a carpet.
+- Photocopiers and laser printers use electrostatic charges.
+- Static electricity builds up more easily in dry weather.
+
+----------------------------------------
+SAVE AS: images/grade5/automatic-parking-lot-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Automatic parking lot (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade5/burglar-alarm-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Burglar alarm (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade5/moving-tissue-paper-caterpillar.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Moving tissue paper caterpillar". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Tissue paper contains tiny spaces that allow water to travel through it.
+- Water can move through narrow spaces through capillary action.
+- Plants use capillary action along with other processes to transport water.
+- Paper towels absorb water because of their cellulose fibres.
+- Water molecules attract one another through a property called cohesion.
+- Water molecules can stick to other materials through adhesion.
+- Some desert beetles have special body surfaces that help them collect water.
+- Real caterpillars have six true legs and additional structures called prolegs.
+
+----------------------------------------
+SAVE AS: images/grade5/aqua-alert.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Aqua Alert". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Spinning wheels combine mathematics, physics and probability.
+- A fair wheel with eight equal sections gives each section a one-in-eight chance of being selected.
+- A complete rotation of a wheel measures 360 degrees.
+- Friction gradually slows down a spinning wheel.
+- Zero is the identity element for addition.
+- Addition and subtraction can undo each other.
+- Game designers use probability to create challenges and rewards.
+- Ferris wheels and bicycle wheels demonstrate rotational motion.
+
+----------------------------------------
+SAVE AS: images/grade5/solar-system-scale-model.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Solar system scale model". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The Sun contains approximately 99.86% of the solar system's mass.
+- A day on Venus is longer than its year.
+- Jupiter is so large that more than 1,300 Earths could fit inside it by volume.
+- Saturn's average density is lower than that of water.
+- Sunsets on Mars appear blue near the Sun.
+- Mercury is the closest planet to the Sun, but Venus is the hottest.
+- Footprints on the Moon can survive for millions of years.
+- Uranus rotates almost on its side.
+
+----------------------------------------
+SAVE AS: images/grade5/cargo-cable-the-hill-rescue-system.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Cargo Cable: the hill rescue system". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Pulleys can help us lift heavy objects using less force when arranged in suitable systems.
+- Cable cars can transport people across mountains without roads.
+- Elevators use cables and pulley systems in many tall buildings.
+- Rescue teams use rope and pulley systems to rescue people from difficult locations.
+- Construction cranes use pulleys to lift extremely heavy materials.
+- Ziplining works with the help of gravity.
+- Counterweights can reduce the energy needed to lift loads.
+- Some modern cable cars are powered by electricity generated from renewable sources.
+
+----------------------------------------
+SAVE AS: images/grade5/magnet-pole-activity-with-iron-filings.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Magnet pole activity with iron filings". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Earth behaves like a giant magnet.
+- Magnets have two poles called north and south.
+- Cutting an ordinary magnet into two pieces creates two smaller magnets, each with two poles.
+- Some birds use Earth's magnetic field to help them navigate.
+- MRI machines use powerful magnets to help doctors examine the human body.
+- Maglev trains use magnetic forces to levitate above their tracks.
+- Headphones and speakers use magnets to help produce sound.
+- Some bacteria naturally produce tiny magnetic particles.
+
+----------------------------------------
+SAVE AS: images/grade5/thermal-expansion-in-hot-and-cold-water.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Thermal expansion in hot and cold water". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The Eiffel Tower grows in summer! It can become around 15 centimetres taller when its metal structure expands due to heat.
+- Bridges need breathing space! Engineers provide expansion joints to allow bridges to expand in summer and contract in winter.
+- Railway tracks can bend in extreme heat! High temperatures can cause metal tracks to expand and buckle if not properly designed.
+- A balloon can grow without blowing into it! Heating the air inside a flexible balloon can cause it to expand.
+- Hot water can unlock a stubborn jar! A metal lid expands slightly when heated, making it easier to open.
+- Even aeroplanes expand! The Concorde aircraft could become several centimetres longer during high-speed flight due to heating.
+- Electric wires sag more in summer! Metal wires expand when heated and contract when cooled.
+- Thermometers use the magic of expansion! Traditional liquid thermometers work because the liquid expands as its temperature increases.
+
+----------------------------------------
+SAVE AS: images/grade5/grandparent-safety-detector-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Grandparent safety detector (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade5/smart-bin-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Smart bin (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade5/catch-the-falling-objects-computer.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Catch the Falling Objects (Computer)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Fruits are healthy foods that give our body vitamins and minerals.
+- Apples float in water because they contain about 25% air!
+- Bananas are technically classified as berries.
+- Oranges are famous for being rich in Vitamin C.
+- Playing games can improve our concentration and problem-solving skills.
+- Video games can help develop hand-eye coordination.
+- The human brain makes decisions very quickly when catching moving objects.
+- Reaction time is important in games that involve catching falling objects.
+
+----------------------------------------
+SAVE AS: images/grade6/spot-the-deficiency-risk.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Spot the deficiency risk". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The Wound-Healing Hero! (Vitamin C)
+- Vitamin C helps in wound healing and collagen formation.
+- The Bone-Building Mineral! (Calcium)
+- Calcium helps build strong bones and teeth and supports muscle contraction.
+- The Oxygen Delivery Mineral! (Iron)
+- Iron helps haemoglobin in red blood cells carry oxygen throughout the body.
+
+----------------------------------------
+SAVE AS: images/grade6/nitrogen-the-invisible-hero-of-everyday-life-model.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Nitrogen – the invisible hero of everyday life (Model)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Legume plants like peas, beans and peanuts have special bacteria in their root nodules that help convert nitrogen into usable forms.
+- Tiny microorganisms are the real heroes of the nitrogen cycle!
+- Lightning can fix nitrogen from the atmosphere and help convert it into compounds that enter the soil.
+- Plants use nitrogen to make proteins and DNA, helping them grow.
+- Animals get nitrogen by eating plants or other animals.
+- When plants and animals die, decomposers return nitrogen compounds to the soil.
+- Some bacteria convert nitrogen compounds back into nitrogen gas, returning it to the atmosphere.
+- The nitrogen cycle is a continuous recycling system—nitrogen keeps moving between air, soil, plants, animals and microorganisms.
+
+----------------------------------------
+SAVE AS: images/grade6/nitrogen-the-hidden-element-in-milk-activity.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Nitrogen: the hidden element in milk! (Activity)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Milk contains nitrogen! — Nitrogen is present mainly in proteins such as casein and whey proteins.
+- Nitrogen helps build our body — Proteins containing nitrogen are needed for the growth and repair of muscles and tissues.
+- Casein is the main protein in milk — It contains nitrogen atoms as part of its structure.
+- Where does the nitrogen come from? — Cows obtain nitrogen mainly from proteins in their feed, which ultimately comes from plants.
+- Nitrogen travels through nature — Nitrogen moves through a cycle: soil → plants → animals → milk → humans.
+- DNA also contains nitrogen — The nitrogen we obtain from food is important for making molecules such as DNA and RNA.
+- Nitrogen is everywhere! — About 78% of Earth’s atmosphere is nitrogen gas, but our bodies cannot directly use atmospheric nitrogen.
+
+----------------------------------------
+SAVE AS: images/grade6/dancing-paper-people.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Dancing paper people". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A lightning bolt is a giant electrical discharge caused by the build-up of electric charges in clouds.
+- Lightning can heat the surrounding air to temperatures much hotter than the surface of the Sun.
+- Rubbing a balloon against dry hair transfers electrons, allowing the balloon to attract lightweight objects.
+- Your hair may stand up when you touch a Van de Graaff generator because all the strands acquire similar electric charges and repel one another.
+- Static electricity is responsible for the tiny shocks we sometimes experience when touching metal objects after walking on carpets.
+- Photocopiers use electrostatic charges to attract toner powder and create images on paper.
+- Electrostatic precipitators use electric charges to remove dust and smoke particles from factory emissions.
+- Static electricity is used in spray painting to help paint droplets spread evenly over surfaces and reduce wastage.
+
+----------------------------------------
+SAVE AS: images/grade6/constellations-theatre.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Constellations theatre". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- There are 88 officially recognised constellations covering the entire sky.
+- The stars forming a constellation may be millions of kilometres apart from one another in space, even though they appear close together from Earth.
+- Orion is popularly known as the Hunter and is easily recognised by the three bright stars forming Orion's Belt.
+- The Big Dipper is a famous pattern of seven stars that forms part of the constellation Ursa Major.
+- The North Star, also called Polaris, appears almost stationary in the sky and helps us identify the northern direction.
+- Ancient sailors used familiar star patterns to navigate across oceans long before modern navigation systems existed.
+- Different constellations become visible during different seasons because Earth revolves around the Sun.
+- The International Astronomical Union officially divided the sky into 88 constellations in 1922.
+
+----------------------------------------
+SAVE AS: images/grade6/medicinal-reminder-box-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Medicinal reminder box (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/earthquake-detector-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Earthquake detector (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/pothole-filler-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Pothole filler (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/food-safety-and-security-fssai-licence.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Food safety and security: FSSAI licence". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Be a Smart Food Detective!
+- An attractive package does not always mean healthy food! Compare sugar, salt, fat and nutritional values on food labels before making your choice.
+- Your Refrigerator Is Not a Magic Box!
+- Refrigeration slows down the growth of many harmful microorganisms, but it does not kill all bacteria. Even refrigerated food can become unsafe if stored for too long!
+- The Danger of Cross-Contamination!
+- Using the same chopping board for meat and fresh vegetables without proper cleaning can transfer harmful microbes. Separate boards and clean utensils help prevent contamination.
+
+----------------------------------------
+SAVE AS: images/grade6/waste-water-treatment-and-filter-model.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Waste water treatment and filter (Model)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Sand and gravel can act like natural filters, trapping many suspended impurities.
+- Sunlight can help disinfect water by damaging microorganisms—this is one reason solar water disinfection works.
+- Clear water is not always safe water—harmful microorganisms may be invisible.
+- Filtration does not remove everything; dissolved salts and some microorganisms may require additional treatment.
+- Chlorination is commonly used to kill many disease-causing microorganisms in drinking water.
+- Water purification allows wastewater to be treated and reused, reducing pressure on freshwater resources.
+- Nature itself purifies water through soil, rocks, wetlands and microorganisms.
+- A typical treatment process may involve sedimentation → filtration → disinfection.
+
+----------------------------------------
+SAVE AS: images/grade6/sedimentation-decantation-and-filtration-activity.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Sedimentation, decantation and filtration (Activity)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Sedimentation happens when heavier particles settle to the bottom of a liquid under gravity.
+- Letting muddy water stands can help sand and soil settle—but it doesn’t remove all germs or dissolved substances.
+- Filtration separates solid particles from a liquid by passing the mixture through a material with tiny spaces, such as filter paper.
+- Filter pores are small enough to trap many particles, but ordinary filters may not remove dissolved chemicals or microbes.
+- Water treatment often combines steps—such as settling, filtration, and disinfection—to make water safer.
+- You can make dirty water look clearer with a simple filter, but don’t drink it unless it has been properly treated.
+
+----------------------------------------
+SAVE AS: images/grade6/types-of-motion.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Types of motion". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Earth Never Stops Moving: Earth rotates on its axis, producing day and night, while revolving around the Sun once every year.
+- The Fastest Moving Objects: Light travels at approximately 300,000 kilometres per second in a vacuum, making it much faster than any moving vehicle.
+- A Spinning Top: A spinning top can remain upright for some time because of its rotational motion and angular momentum.
+- Your Heart Is Always Moving: The human heart produces repeated rhythmic contractions and relaxations. This is an example of periodic motion.
+- The Moon Moves Around Earth: The Moon revolves around Earth, completing one orbit in approximately 27.3 days.
+- A Guitar String Dances: When a guitar string is plucked, it vibrates rapidly and produces sound. This is oscillatory motion.
+- Roller Coasters Combine Different Motions: A roller coaster moves along a track while its wheels rotate. Different types of motion occur together!
+- Satellites Are Always Moving: Artificial satellites travel around Earth at high speeds and follow carefully planned orbital paths.
+
+----------------------------------------
+SAVE AS: images/grade6/diy-thermometer.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "DIY thermometer". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The First Thermoscope: Galileo Galilei developed an early temperature-indicating device called a thermoscope, which showed changes in temperature but did not have a standard scale.
+- Three Common Temperature Scales: Temperature is commonly measured using Celsius, Fahrenheit and Kelvin scales.
+- Absolute Zero: The lowest possible temperature is approximately minus 273.15°C, also known as absolute zero.
+- Mercury Thermometers: Mercury was traditionally used in thermometers because it expands fairly uniformly with temperature. However, mercury is toxic, so many modern thermometers use safer alternatives.
+- Alcohol Thermometers: Coloured alcohol is used in some thermometers because it expands with temperature and can be easily seen inside the glass tube.
+- The Hottest and Coldest Places: Earth's temperature varies greatly from place to place, from extremely hot deserts to the freezing interiors of Antarctica.
+- Infrared Thermometers: These thermometers detect infrared radiation and can measure surface temperature without touching an object.
+- Temperature in Space: Scientists use special instruments to measure the temperature of planets, stars and other objects in space.
+
+----------------------------------------
+SAVE AS: images/grade6/smart-gutter-guard-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Smart gutter guard (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/automatic-dustbin-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Automatic dustbin (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/shadow-and-light-lab-simulation-on-scratch.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Shadow and Light Lab – Simulation on Scratch". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Light travels at approximately 300,000 kilometres per second in a vacuum.
+- Shadows are formed when an object blocks light from reaching a surface.
+- Your shadow is usually shortest around midday because the Sun is highest in the sky.
+- A shadow can change its size depending on how close an object is to the light source.
+- White light is actually made up of all the colours of the visible spectrum.
+- A rainbow forms when sunlight is refracted, reflected and dispersed inside water droplets.
+- You can never catch your own shadow because it changes position as you move!
+
+----------------------------------------
+SAVE AS: images/grade6/cosmic-room-the-milky-way.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Cosmic room: the Milky Way". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/don-t-drop-the-ball-challenge.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Don't Drop the Ball challenge". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/floating-balloon-chain.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Floating balloon chain". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/sound-in-different-length-tubes.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Sound in different length tubes". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade6/math.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "MATH". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade7/forensic-crime-scene-blood-group-compatibility-test.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Forensic Crime Scene – Blood group compatibility test". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Blood Groups Follow Family Genetics!
+- A person's ABO blood group is inherited from their parents. The A and B alleles are codominant, while O is recessive.
+- More Than Just Eight Blood Groups!
+- Besides the ABO and Rh systems, scientists have discovered many other blood group systems, including Kell, Duffy and Kidd. These are important in advanced blood transfusion matching.
+
+----------------------------------------
+SAVE AS: images/grade7/stroop-effect-don-t-touch-the-colour-i-say.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Stroop Effect: Don't Touch the Colour I Say!". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A Test Used by Scientists!
+- Psychologists use the Stroop test to study attention, selective focus, processing speed and cognitive control.
+- Two Tasks, One Brain!
+- The Stroop test makes the brain handle two competing tasks: reading the word and identifying its ink colour. This creates interference and slows down responses.
+
+----------------------------------------
+SAVE AS: images/grade7/carbon-purification-in-industries-model.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Carbon purification in industries (Model)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Carbon is present in the air as carbon dioxide (CO₂).
+- Plants absorb carbon dioxide during photosynthesis and use carbon to make food.
+- Trees act as natural carbon storage systems by storing carbon in their trunks, roots and leaves.
+- Activated charcoal has millions of tiny pores that help trap certain impurities from air and water.
+- Activated carbon filters are used in water purifiers to remove many unwanted chemicals, colours and bad smells.
+- Industries use special purification techniques to remove unwanted substances from carbon materials.
+- Burning coal, wood and petrol releases carbon dioxide into the atmosphere.
+- Carbon keep moving between the atmosphere, oceans, soil and living organisms through the carbon cycle.
+
+----------------------------------------
+SAVE AS: images/grade7/air-has-carbon-too-activity.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Air has carbon too! (Activity)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Air contains carbon mostly in the form of carbon dioxide (CO₂)—an invisible gas.
+- People and animals breathe out CO₂ as their bodies release energy from food.
+- Plants take in CO₂ during photosynthesis and use its carbon to build sugars and plant matter.
+- Carbon also move through oceans, soil, rocks, living things, and the atmosphere in the carbon cycle.
+- Burning fuels such as petrol, gas, and coal releases carbon that had been stored underground.
+- Limewater turns cloudy when it reacts with CO₂, making an invisible gas easier to detect.
+
+----------------------------------------
+SAVE AS: images/grade7/ac-made-from-kulhads.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "AC made from kulhads". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Water stored in an earthen pot stays cool because tiny pores in the clay allow water to seep through and evaporate from its outer surface.
+- Evaporation is a cooling process because water absorbs heat from its surroundings when it changes from liquid into water vapour.
+- Traditional desert coolers use the same principle of evaporative cooling to cool the air during hot weather.
+- Evaporative cooling works more effectively in hot, dry climates than in humid climates because dry air can absorb more water vapour.
+- The human body also uses evaporative cooling! When we sweat, the evaporation of sweat from our skin helps cool us down.
+- In some parts of India and other countries, traditional earthen pots called matkas are still used to store naturally cooled drinking water.
+- A pot-in-pot refrigerator, also known as a Zeer pot, uses two earthen pots with wet sand between them to keep fruits and vegetables fresh for longer without electricity.
+- Unlike conventional air conditioners, evaporative coolers do not require refrigerant gases to produce their cooling effect. They use water evaporation and air circulation.
+
+----------------------------------------
+SAVE AS: images/grade7/pinhole-camera.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Pinhole camera". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The pinhole camera is based on the principle that light travels in straight lines, known as rectilinear propagation of light.
+- A pinhole camera can form an image without using a lens.
+- The image formed by a pinhole camera is always real and inverted.
+- The basic principle of the pinhole camera was known in ancient times and was used in a device called the Camera Obscura.
+- Artists once used Camera Obscura to project outdoor scenes onto a surface to help them draw accurate pictures.
+- A smaller pinhole generally produces a sharper but dimmer image, while a larger hole produces a brighter but blurrier image.
+- A pinhole camera can be used to observe a solar eclipse safely by projecting the Sun's image onto a screen without looking directly at it.
+- The size of the image formed by a pinhole camera depends on the distance between the object, the pinhole and the screen.
+
+----------------------------------------
+SAVE AS: images/grade7/beach-cleaner-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Beach cleaner (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade7/water-quality-tester-robotics.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Water quality tester (Robotics)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade7/rescue-robot-challenge-game.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Rescue Robot Challenge – Game". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Robots can be programmed to follow instructions and complete different tasks.
+- Robots are used in real life to help rescue people during dangerous situations.
+- Mazes are puzzles that help improve problem-solving and logical thinking.
+- Robots use sensors to detect obstacles and avoid collisions.
+- A robot can move in four directions: up, down, left and right.
+- Rescue robots can be used to search for people in disaster areas.
+- Computers follow instructions step by step, just like the robot in this game.
+- A small mistake in programming can change how a robot behaves.
+
+----------------------------------------
+SAVE AS: images/grade7/math-and-mystery.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Math and Mystery". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade8/the-immune-system-the-body-s-defence-team-in-action.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The Immune System: The Body's Defence Team in Action!". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Skin is your first shield! It acts as a physical barrier against invading microorganisms.
+- Fever is part of the defence response! A rise in body temperature can help the immune system respond to infection.
+
+----------------------------------------
+SAVE AS: images/grade8/forensic-crime-scene-fingerprint-lifting-technique.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Forensic Crime Scene – Fingerprint lifting technique". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Every Fingerprint Has a Story!
+- Fingerprints develop before birth and their ridge patterns remain largely unchanged throughout life.
+- No Two Fingerprints Are Exactly Alike!
+- Even identical twins have different fingerprints! This makes fingerprints valuable evidence for personal identification.
+
+----------------------------------------
+SAVE AS: images/grade8/ph-station-model.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "pH station (Model)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Lemon juice is acidic, with a pH of around 2.
+- Soap is usually basic, with a pH above 7.
+- Pure water has a pH of 7, which is neutral at 25°C.
+- A substance with pH 2 is 100 times more acidic than a substance with pH 4.
+- Soft drinks are acidic because they contain acids such as carbonic acid and sometimes phosphoric acid.
+- Your mouth becomes more acidic when bacteria break down sugars, which can damage tooth enamel.
+- Plants grow best within particular soil pH ranges. Different plants prefer different pH levels.
+- An ant bite contains formic acid, which is responsible for its acidic nature.
+
+----------------------------------------
+SAVE AS: images/grade8/the-invisible-transformation-acid-and-base-to-redox-reaction.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The invisible transformation – Acid and base to redox reaction". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Acids donate protons—in chemistry, a proton is a hydrogen ion, written as H⁺.
+- Bases can accept protons or release hydroxide ions (OH⁻), depending on the definition being used.
+- In a redox reaction, electrons move from one substance to another: one loses electrons, while another gains them.
+- The word redox comes from reduction and oxidation—two processes that always happen together.
+- A sliced apple turning brown is a familiar example of oxidation: substances in the apple react with oxygen.
+- Rust forms when iron reacts with oxygen and water—another slow redox transformation.
+- Acids and bases can change an indicator’s color, making an invisible chemical difference visible.
+
+----------------------------------------
+SAVE AS: images/grade8/hydroponics-plants.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Hydroponics plants". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Hydroponics can save up to 90% of water compared with traditional farming in some systems.
+- Lettuce can grow faster in hydroponic systems under well-controlled conditions.
+- Strawberries, tomatoes, spinach and lettuce can all be grown hydroponically.
+- NASA has researched hydroponics to grow fresh food for astronauts in space!
+- Plants absorb nutrients in the form of dissolved mineral ions through their roots.
+- Cocopeat can support plant roots even though it does not provide all the nutrients plants need.
+- Hydroponics makes farming possible on rooftops, balconies and in indoor spaces.
+- No soil means fewer soil-borne pests and diseases, although other pests can still affect plants.
+
+----------------------------------------
+SAVE AS: images/grade8/biodegradable-plastic.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Biodegradable plastic". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Banana peels contain cellulose and starch, useful natural polymers.
+- Kitchen waste can become a useful product instead of going to the bin.
+- Glycerine makes bioplastic more flexible and less brittle.
+- Banana bioplastic can biodegrade under suitable conditions, unlike conventional plastic.
+- Its properties can change depending on the amount of starch, glycerine and other ingredients used.
+- Bioplastic is not necessarily edible! “Bio” means it is made from biological/renewable materials, not that it is safe to eat.
+- A banana peel that takes minutes to throw away can become the raw material for a material designed to reduce dependence on petroleum-based plastic.
+
+----------------------------------------
+SAVE AS: images/grade8/the-infinity-well.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The Infinity Well". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A plane mirror produces an image that is virtual, erect and of the same size as the object.
+- When two plane mirrors are placed parallel to each other, they can produce repeated reflections that appear to continue endlessly.
+- A partially reflecting mirror is also called a two-way mirror or a semi-transparent mirror. It reflects some light and allows some light to pass through.
+- The Moon does not produce its own light. We see it because its surface reflects sunlight towards Earth.
+- A kaleidoscope uses multiple reflections between inclined mirrors to create beautiful and symmetrical patterns.
+- Periscopes use mirrors or prisms to allow people to see objects that are not directly in their line of sight. They are commonly associated with submarines.
+- The repeated reflections in an infinity mirror gradually become dimmer because no mirror reflects all the light falling on it.
+- Some modern art installations use infinity mirrors and LED lights to create the illusion of endless tunnels, even though the actual structure is only a few centimetres deep.
+
+----------------------------------------
+SAVE AS: images/grade8/phases-of-moon.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Phases of Moon". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The Moon takes approximately 27.3 days to complete one orbit around the Earth.
+- A complete cycle of Moon phases, from one New Moon to the next, takes about 29.5 days.
+- The Moon is Earth's only natural satellite.
+- The Moon does not produce its own light. It shines by reflecting sunlight.
+- The same side of the Moon always faces the Earth because its rotation and revolution take almost the same time.
+- The Moon is slowly moving away from Earth at approximately 3.8 centimetres every year.
+- The Moon's gravitational pull plays an important role in causing ocean tides on Earth.
+- The Islamic calendar follows the lunar cycle, while the Hindu calendar also uses Moon phases to determine festivals and important dates.
+
+----------------------------------------
+SAVE AS: images/grade8/fire-detector-and-extinguisher-with-arduino.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Fire detector and extinguisher with Arduino". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade8/automatic-solar-panel-tracker.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Automatic solar panel tracker". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade8/designing-a-website-svis-science-fest.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Designing a website – 'SVIS Science Fest'". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The first website in the world was created by Tim Berners-Lee in 1991.
+- HTML stands for HyperText Markup Language.
+- HTML is used to create the structure of webpages.
+- A hyperlink allows us to jump from one webpage to another with just one click.
+- Images can also be used as clickable links on websites.
+- CSS stands for Cascading Style Sheets and helps make websites colourful and attractive.
+- The word "website" comes from the idea of a collection of related webpages.
+- Web browsers like Google Chrome and Microsoft Edge help us view websites.
+
+----------------------------------------
+SAVE AS: images/grade8/hydraulic-lift.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Hydraulic lift". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- (no facts supplied: show students building, testing and explaining this project)
+
+----------------------------------------
+SAVE AS: images/grade9/cell-to-cure-unravelling-the-cancer-journey.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Cell to Cure: Unravelling the Cancer Journey". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Science Is Finding Smarter Ways to Fight Cancer!
+- Newer approaches such as CAR T-cell therapy and personalised cancer treatment are helping doctors develop more specific treatment strategies.
+- DNA – The Instruction Manual of Life!
+- DNA contains instructions that control how cells grow, divide and function. Mutations in certain genes can disrupt these controls and contribute to cancer development.
+
+----------------------------------------
+SAVE AS: images/grade9/precision-farming.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Precision farming". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Drones – The Flying Farmers!
+- Agricultural drones capture images of fields and help identify crop stress, pest attacks and areas needing attention. They allow farmers to monitor large fields efficiently.
+- Artificial Intelligence – The Future of Farming!
+- AI-powered tools can analyse photographs and sensor data to identify plant diseases, predict crop stress and support better agricultural decisions.
+
+----------------------------------------
+SAVE AS: images/grade9/seedless-varieties-the-ethical-concern.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Seedless varieties – the ethical concern". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- No Seeds, No Problem? (The Science of Seedlessness!)
+- Seedless fruits can develop through processes such as parthenocarpy (fruit development without fertilisation) or stenospermocarpy (fertilisation occurs, but seeds fail to develop fully). Scientists use plant breeding and other techniques to develop seedless varieties.
+- Biodiversity at Risk? (Environmental and Ethical Concern)
+- Widespread cultivation of a limited number of commercial varieties can reduce the cultivation of traditional varieties. Conserving indigenous germplasm helps protect genetic diversity, which may provide useful traits for future crop improvement and climate resilience.
+
+----------------------------------------
+SAVE AS: images/grade9/hydrolysis-of-water-activity.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Hydrolysis of water (Activity)". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- Water can be split into hydrogen and oxygen using electricity.
+- Electricity can cause chemical changes—this is called electrolysis.
+- During water electrolysis, twice as much hydrogen as oxygen is produced.
+- The hydrogen produced by electrolysis can be used as a clean fuel for vehicles.
+- Electrolysis is used for electroplating, giving objects a shiny protective coating.
+- Many metals, such as aluminium, are extracted from their ores using electrolysis.
+- Electrolysis can make substances undergo chemical reactions that cannot happen simply by mixing them.
+- If the electricity comes from solar or wind energy, hydrogen production by electrolysis can be very environmentally friendly.
+
+----------------------------------------
+SAVE AS: images/grade9/the-hydrogen-fuel-car.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The Hydrogen fuel car". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The main product is water! In a hydrogen fuel cell, hydrogen reacts with oxygen to produce electricity, heat and water.
+- Very low tailpipe pollution — A fuel-cell vehicle’s tailpipe mainly releases water vapour and warm air.
+- It is like a tiny power plant! The fuel cell converts the chemical energy of hydrogen directly into electrical energy.
+- Hydrogen is extremely light — It is the lightest element in the periodic table.
+- Refuelling can be quick — Hydrogen fuel-cell cars can generally be refuelled much faster than many battery-electric cars can be recharged.
+- Hydrogen can be green — When hydrogen is produced using renewable electricity, such as solar or wind power, its overall environmental impact can be much lower.
+- Hydrogen is highly flammable, so it must be stored and handled using specially designed systems
+
+----------------------------------------
+SAVE AS: images/grade9/the-science-of-inertia.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "The Science of Inertia". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- A Passenger's Surprise: When a moving bus stops suddenly, passengers move forward because their bodies tend to remain in motion.
+- The Tablecloth Trick: A tablecloth can be pulled quickly from under plates and glasses because objects tend to remain at rest due to inertia.
+- Heavy Objects Have More Inertia: A loaded truck is harder to start or stop than a bicycle because greater mass means greater inertia.
+- Seat Belts Save Lives: Seat belts protect passengers by preventing them from moving forward when a vehicle stops suddenly.
+- Dusting Makes Things Clean: When a carpet is beaten, dust particles tend to remain at rest while the carpet moves, helping the dust fall off.
+- The Egg Experiment: When a raw egg and a boiled egg are spun, they behave differently because of the movement of the liquid inside the raw egg.
+- Spacecraft Keep Moving: In space, where there is very little resistance, a spacecraft can continue moving for a long time without continuous engine thrust.
+- Smartphones Use Inertia Sensors: Tiny devices called accelerometers and gyroscopes help smartphones detect movement, tilting and changes in direction.
+
+----------------------------------------
+SAVE AS: images/grade9/roller-coaster.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Roller coaster". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- The World's Tallest Roller Coaster: Kingda Ka in New Jersey was famous for its enormous height of 456 feet. It closed permanently in 2024.
+- The World's First Looping Coaster: The Flip Flap Railway, introduced in 1895, was one of the earliest roller coasters to feature a vertical loop.
+- Not All Roller Coasters Have Engines: Many coasters use a chain lift or cable system to reach the first hill. Gravity then helps power much of the ride.
+- Why Do We Feel Weightless? When a roller coaster travels over certain hills, riders may experience a sensation called airtime, making them feel as if they are floating.
+- Why Are Loops Teardrop-Shaped? Modern loops are designed with a teardrop-like shape to manage the forces acting on riders.
+- The Fastest Rides Use Magnetic Technology: Some roller coasters use electromagnetic launch systems to accelerate trains to very high speeds.
+- Roller Coasters Have Brakes: Magnetic and friction brakes help control the speed of the train and bring it safely to a stop.
+- Roller Coasters Are Tested Before Opening: Engineers use computer simulations, sensors and repeated test runs to check ride performance and safety.
+
+----------------------------------------
+SAVE AS: images/grade9/smart-waste-watch-simulator-ai-powered-cafeteria-waste-reduction.jpg
+PROMPT:
+Create a landscape 16:9 (1920x1080) educational infographic poster for primary/middle school students, in the same style as my reference images: bright colourful background, large bold title banner at the top, 4-6 rounded labelled panels, realistic photo-style illustrations (children doing the activity, real objects, clear diagrams), short captions, clean modern fonts. Title: "Smart Waste Watch Simulator: AI-powered cafeteria waste reduction". Keep all text spelled correctly and inside the image edges. Use these facts for the captions:
+- An AI system can be trained to recognise different types of food waste using pictures!
+- A banana peel can take several weeks or months to decompose, depending on environmental conditions.
+- Food thrown into landfills can produce methane, a powerful greenhouse gas.
+- Vegetable peels, fruit scraps and leftover food can be turned into nutrient-rich compost.
+- AI can analyse cafeteria waste patterns and help identify which foods students throw away most often.
+- Smart weighing systems can measure how much food is wasted every day.
+- Even a small change, like taking only as much food as you can eat, can make a big difference!
+- AI doesn't just recognise faces; it can also recognise objects, food items and even classify waste!
